@@ -1,0 +1,21 @@
+:root {
+    --primary: #2563eb;
+    --secondary: #64748b;
+    --bg: #f8fafc;
+    --card: #ffffff;
+}
+
+body { font-family: 'Segoe UI', sans-serif; background: var(--bg); margin: 0; padding: 20px; color: #1e293b; }
+header { text-align: center; margin-bottom: 30px; }
+.card { background: var(--card); padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); margin-bottom: 20px; }
+.input-group { display: flex; gap: 10px; margin-bottom: 15px; }
+input { padding: 8px; border: 1px solid #cbd5e1; border-radius: 6px; flex-grow: 1; }
+button { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; transition: 0.3s; }
+button:hover { opacity: 0.9; }
+button.secondary { background: var(--secondary); }
+.grid-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 15px; font-weight: bold; }
+.table-container { overflow-x: auto; margin: 20px 0; }
+table { width: 100%; border-collapse: collapse; text-align: center; }
+th, td { padding: 12px; border-bottom: 1px solid #e2e8f0; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+canvas { max-height: 400px; }

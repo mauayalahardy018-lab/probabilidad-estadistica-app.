@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web App Probabilidad y Estadística</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Calculadora de Probabilidad y Estadística</h1>
+        <p>Práctica Individual - Publicación GitHub Pages</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>1. Ingreso de Datos (Mínimo 20)</h2>
+            <div class="input-group">
+                <input type="text" id="dataInput" placeholder="Ej: 10, 20, 15, 30...">
+                <button onclick="processManualData()">Procesar Manual</button>
+                <button onclick="generateRandomData()" class="secondary">Generar Aleatorios</button>
+            </div>
+            <p id="dataDisplay">Esperando datos...</p>
+        </section>
+
+        <section class="card">
+            <h2>2. Cálculos Estadísticos</h2>
+            <div id="statsResults" class="grid-stats">
+                <div>Media: <span id="mean">-</span></div>
+                <div>Mediana: <span id="median">-</span></div>
+                <div>Moda: <span id="mode">-</span></div>
+                <div>Rango: <span id="range">-</span></div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. Tabla de Frecuencias y Gráficos</h2>
+            <div class="table-container">
+                <table id="freqTable">
+                    <thead>
+                        <tr>
+                            <th>Dato (x)</th>
+                            <th>fi</th>
+                            <th>fr</th>
+                            <th>Fi</th>
+                            <th>Fr</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <canvas id="mainChart"></canvas>
+            <div class="chart-controls">
+                <button onclick="updateChart('histogram')">Histograma</button>
+                <button onclick="updateChart('polygon')">Polígono</button>
+                <button onclick="updateChart('ojiva')">Ojiva</button>
+                <button onclick="updateChart('pareto')">Pareto</button>
+            </div>
+        </section>
+
+        <section class="card grid-2">
+            <div>
+                <h2>4. Combinatoria</h2>
+                <input type="number" id="nVal" placeholder="n">
+                <input type="number" id="rVal" placeholder="r">
+                <button onclick="calcCombinatoria()">Calcular</button>
+                <p>Permutación: <span id="permRes">-</span></p>
+                <p>Combinación: <span id="combRes">-</span></p>
+            </div>
+            <div>
+                <h2>5. Conjuntos</h2>
+                <input type="text" id="setA" placeholder="Conjunto A (1,2,3)">
+                <input type="text" id="setB" placeholder="Conjunto B (3,4,5)">
+                <button onclick="calcSets()">Operar</button>
+                <p>Unión: <span id="unionRes">-</span></p>
+                <p>Intersección: <span id="interRes">-</span></p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
